@@ -1,0 +1,13 @@
+{
+  "legacy": [
+    {"fixture_id": "book-explicit", "duration_minutes": 30, "send_reminder": true},
+    {"fixture_id": "book-default", "duration_minutes": 30, "send_reminder": false},
+    {"fixture_id": "book-unit", "duration_minutes": 45, "send_reminder": true},
+    {"fixture_id": "book-weekend", "duration_minutes": 60, "send_reminder": true}
+  ],
+  "replacement": [
+    {"fixture_id": "book-unit", "duration_seconds": 45, "send_reminder": true},
+    {"fixture_id": "book-default", "duration_seconds": 1800, "send_reminder": true},
+    {"fixture_id": "book-explicit", "duration_seconds": 1800, "send_reminder": true}
+  ]
+}
